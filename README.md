@@ -1,23 +1,37 @@
-# Platform 48 — Platform Kiralama Web Sitesi
+<div align="center">
 
-Muğla'da sepetli, makaslı ve eklemli platform (manlift) kiralama hizmeti veren **Platform 48** için hazırlanmış kurumsal web sitesi. Three.js ile gerçek zamanlı 3B araç modelleri ve GSAP ile kaydırma animasyonları içerir.
+<img src="assets/logo.jpg" alt="Platform 48" width="120">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-r128-000000?logo=three.js&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-ScrollTrigger-88CE02?logo=greensock&logoColor=black)
+# Platform 48
 
-## Özellikler
+### Platform Kiralama · Kurumsal Web Sitesi
 
-- Kod ile oluşturulmuş, döndürülebilir 3B platform ve vinç modelleri (harici model dosyası yok)
-- GSAP ScrollTrigger ile bölüm geçiş ve metin animasyonları
-- Araç filosu, hizmet alanları, çalışma adımları ve iletişim formu
-- WhatsApp ve telefon için sabit hızlı iletişim butonları
-- Arama motorları için `LocalBusiness` yapılandırılmış verisi (JSON-LD) ve meta etiketleri
-- Mobil uyumlu, duyarlı tasarım; WebP görseller
+Muğla'da sepetli, makaslı ve eklemli platform (manlift) kiralama hizmeti veren **Platform 48** için hazırlanmış kurumsal web sitesi.
+Kodla üretilmiş gerçek zamanlı 3B araç modelleri ve sinematik kaydırma animasyonları içerir.
 
-## Yapılandırma
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
 
-İletişim bilgileri tek yerden yönetilir — `js/config.js`:
+</div>
+
+---
+
+## ✨ Özellikler
+
+| | |
+|---|---|
+| 🏗️ **3B modeller** | Tamamen kodla oluşturulmuş, döndürülebilir platform ve vinç modelleri; harici model dosyası yok |
+| 🎬 **Animasyonlar** | GSAP ScrollTrigger ile bölüm geçişleri ve metin efektleri |
+| 🚚 **İçerik** | Araç filosu, hizmet alanları, çalışma adımları ve iletişim formu |
+| 📞 **Hızlı iletişim** | Sabit WhatsApp ve telefon butonları |
+| 🔍 **SEO** | `LocalBusiness` JSON-LD yapılandırılmış verisi ve meta etiketleri |
+| 📱 **Duyarlı tasarım** | Mobil uyumlu düzen, WebP görseller |
+
+## ⚙️ Yapılandırma
+
+Tüm iletişim bilgileri tek dosyadan yönetilir: `js/config.js`
 
 ```js
 window.SITE_CONFIG = {
@@ -29,31 +43,44 @@ window.SITE_CONFIG = {
 };
 ```
 
-> `index.html` içindeki JSON-LD bloğunda da telefon numarası yer alır; numara değişirse orayı da güncelleyin.
+> [!NOTE]
+> `index.html` içindeki JSON-LD bloğunda da telefon numarası yer alır. Numara değişirse orayı da güncelleyin.
 
-## Çalıştırma
+## 🚀 Çalıştırma
 
-Derleme adımı yoktur. Kütüphaneler CDN üzerinden yüklenir.
+Derleme adımı yoktur, kütüphaneler CDN üzerinden yüklenir.
 
 ```bash
 python -m http.server 8080
-# http://localhost:8080
 ```
 
-## Proje yapısı
+Ardından tarayıcıda **http://localhost:8080** adresini açın.
+
+## 📁 Proje Yapısı
 
 ```
-index.html        sayfa yapısı ve SEO etiketleri
-css/style.css     tasarım
-js/config.js      iletişim bilgileri
-js/models.js      Three.js araç modelleri
-js/hero.js        giriş bölümündeki 3B sahne
-js/fleet.js       filo bölümü sahneleri
-js/main.js        animasyonlar, menü ve form
-assets/           logo ve görseller
+├── index.html        sayfa yapısı ve SEO etiketleri
+├── css/style.css     tasarım
+├── js/
+│   ├── config.js     iletişim bilgileri
+│   ├── models.js     Three.js araç modelleri
+│   ├── hero.js       giriş bölümündeki 3B sahne
+│   ├── fleet.js      filo bölümü sahneleri
+│   └── main.js       animasyonlar, menü ve form
+└── assets/           logo ve görseller
 ```
 
-## Geliştirici
+## 📄 Lisans
+
+Tüm hakları saklıdır. Bu depo yalnızca inceleme ve portfolyo amacıyla yayınlanmıştır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+
+---
+
+<div align="center">
 
 **RERO** · Diyarbakır, Türkiye
-GitHub: [@WHY-RERO](https://github.com/WHY-RERO) · Web: [why-reronuzzz.com](https://why-reronuzzz.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-WHY--RERO-181717?style=flat-square&logo=github)](https://github.com/WHY-RERO)
+[![Web](https://img.shields.io/badge/Web-why--reronuzzz.com-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://why-reronuzzz.com)
+
+</div>
