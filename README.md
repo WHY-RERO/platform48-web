@@ -4,10 +4,10 @@
 
 # Platform 48
 
-### Platform Kiralama · Kurumsal Web Sitesi
+### Aerial Platform Rental · Corporate Website
 
-Muğla'da sepetli, makaslı ve eklemli platform (manlift) kiralama hizmeti veren **Platform 48** için hazırlanmış kurumsal web sitesi.
-Kodla üretilmiş gerçek zamanlı 3B araç modelleri ve sinematik kaydırma animasyonları içerir.
+Corporate website for **Platform 48**, a company in Muğla, Türkiye offering bucket, scissor and articulating boom lift (manlift) rentals.
+Features real-time, code-generated 3D vehicle models and cinematic scroll animations.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -18,61 +18,61 @@ Kodla üretilmiş gerçek zamanlı 3B araç modelleri ve sinematik kaydırma ani
 
 ---
 
-## ✨ Özellikler
+## ✨ Features
 
 | | |
 |---|---|
-| 🏗️ **3B modeller** | Tamamen kodla oluşturulmuş, döndürülebilir platform ve vinç modelleri; harici model dosyası yok |
-| 🎬 **Animasyonlar** | GSAP ScrollTrigger ile bölüm geçişleri ve metin efektleri |
-| 🚚 **İçerik** | Araç filosu, hizmet alanları, çalışma adımları ve iletişim formu |
-| 📞 **Hızlı iletişim** | Sabit WhatsApp ve telefon butonları |
-| 🔍 **SEO** | `LocalBusiness` JSON-LD yapılandırılmış verisi ve meta etiketleri |
-| 📱 **Duyarlı tasarım** | Mobil uyumlu düzen, WebP görseller |
+| 🏗️ **3D models** | Rotatable lift and crane models built entirely in code; no external model files |
+| 🎬 **Animations** | Section transitions and text effects with GSAP ScrollTrigger |
+| 🚚 **Content** | Vehicle fleet, service areas, workflow steps and contact form |
+| 📞 **Quick contact** | Sticky WhatsApp and phone buttons |
+| 🔍 **SEO** | `LocalBusiness` JSON-LD structured data and meta tags |
+| 📱 **Responsive** | Mobile-friendly layout with WebP images |
 
-## ⚙️ Yapılandırma
+## ⚙️ Configuration
 
-Tüm iletişim bilgileri tek dosyadan yönetilir: `js/config.js`
+All contact details are managed in one file: `js/config.js`
 
 ```js
 window.SITE_CONFIG = {
   phoneDisplay: "0 5xx xxx xx xx",
   phoneRaw: "+905xxxxxxxxx",
   whatsapp: "905xxxxxxxxx",
-  email: "info@ornek.com",
+  email: "info@example.com",
   address: "Menteşe / MUĞLA"
 };
 ```
 
 > [!NOTE]
-> `index.html` içindeki JSON-LD bloğunda da telefon numarası yer alır. Numara değişirse orayı da güncelleyin.
+> The phone number also appears in the JSON-LD block inside `index.html`. Update it there too if the number changes.
 
-## 🚀 Çalıştırma
+## 🚀 Running
 
-Derleme adımı yoktur, kütüphaneler CDN üzerinden yüklenir.
+There is no build step; libraries are loaded from a CDN.
 
 ```bash
 python -m http.server 8080
 ```
 
-Ardından tarayıcıda **http://localhost:8080** adresini açın.
+Then open **http://localhost:8080** in your browser.
 
-## 📁 Proje Yapısı
+## 📁 Project Structure
 
 ```
-├── index.html        sayfa yapısı ve SEO etiketleri
-├── css/style.css     tasarım
+├── index.html        page structure and SEO tags
+├── css/style.css     styles
 ├── js/
-│   ├── config.js     iletişim bilgileri
-│   ├── models.js     Three.js araç modelleri
-│   ├── hero.js       giriş bölümündeki 3B sahne
-│   ├── fleet.js      filo bölümü sahneleri
-│   └── main.js       animasyonlar, menü ve form
-└── assets/           logo ve görseller
+│   ├── config.js     contact details
+│   ├── models.js     Three.js vehicle models
+│   ├── hero.js       3D scene in the hero section
+│   ├── fleet.js      fleet section scenes
+│   └── main.js       animations, menu and form
+└── assets/           logo and images
 ```
 
-## 📄 Lisans
+## 📄 License
 
-Tüm hakları saklıdır. Bu depo yalnızca inceleme ve portfolyo amacıyla yayınlanmıştır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+All rights reserved. This repository is published for viewing and portfolio purposes only. See [LICENSE](LICENSE) for details.
 
 ---
 
